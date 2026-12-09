@@ -31,9 +31,8 @@ cask "massiveeq" do
 
   app "MassiveEQ.app"
 
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-dr", "com.apple.quarantine", "#{appdir}/MassiveEQ.app"]
+  postflight_steps do
+    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{appdir}}/MassiveEQ.app"]
   end
 
   zap trash: [

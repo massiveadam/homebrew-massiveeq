@@ -8,7 +8,7 @@ cask "massiveeq" do
   homepage "https://massiveeq.org/"
 
   livecheck do
-    url :stable
+    url :url
     regex(/^(?:macos-)?v(\d+\.\d+\.\d+)$/i)
     strategy :github_releases do |releases, regex|
       releases.filter_map do |release|

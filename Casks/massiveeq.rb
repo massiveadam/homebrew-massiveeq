@@ -1,6 +1,6 @@
 cask "massiveeq" do
-  version "1.0.4"
-  sha256 "41bf83d0b9ef0b1e192bef03f9b4fac20824b1f9e19a79f688ba07ba608b4cb9"
+  version "1.0.5"
+  sha256 "06e0d2721ba11bfabf559407ab2c165ccb95d1752c2c7664009224595b7292a2"
 
   url "https://github.com/massiveadam/massiveeq/releases/download/macos-v#{version}/MassiveEQ-macOS-#{version}.zip"
   name "MassiveEQ"

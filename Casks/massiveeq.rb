@@ -1,8 +1,8 @@
 cask "massiveeq" do
-  version "1.0.5"
-  sha256 "06e0d2721ba11bfabf559407ab2c165ccb95d1752c2c7664009224595b7292a2"
+  version "1.3.0"
+  sha256 "7993ed65e6810de254e799eb0c8fa2ceac484e6048f36012040f7b30a548e6ea"
 
-  url "https://github.com/massiveadam/massiveeq/releases/download/macos-v#{version}/MassiveEQ-macOS-#{version}.zip"
+  url "https://github.com/massiveadam/massiveeq/releases/download/v#{version}/MassiveEQ-macOS-#{version}.zip"
   name "MassiveEQ"
   desc "System-wide parametric playback equalizer"
   homepage "https://massiveeq.org/"
